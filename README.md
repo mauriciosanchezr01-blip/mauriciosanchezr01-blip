@@ -36,7 +36,7 @@ Mi stack integra **Python, SQL, Power BI (DAX avanzado), PostgreSQL y PowerShell
 ### 📜 Proyectos destacados
 
 - 🏅 [Dashboard Seguimiento Desnutrición Aguda — DSSA Antioquia](https://dssa.gov.co/seguimiento-a-la-desnutricion-aguda) · *Gobernación de Antioquia · 2024*
-- 🏅 [Investigación en Analítica de Datos en Salud](https://bibliotecadigital.udea.edu.co/entities/publication/9eb93c62-6bc6-48d9-aea1-994f5c85fd30) · *Universidad de Antioquia*
+- 🏅 [Investigación en Analítica de Datos en Salud](https://app.powerbi.com/view?r=eyJrIjoiMzI1MTVlNzMtMzE4Yy00NmFmLTlhNTctZTkwZmYxMmVhZmY5IiwidCI6Ijk5ZTFlNzIxLTcxODQtNDk4ZS04YWZmLWIyYWQ0ZTUzYzFjMiIsImMiOjR9&pageName=647be3de946833082340) · *Universidad de Antioquia*
 
 ---
 
